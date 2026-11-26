@@ -12,6 +12,30 @@ const nextConfig: NextConfig = {
       },
     },
   },
+  images: {
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "images.unsplash.com",
+      },
+      {
+        protocol: "https",
+        hostname: "assets.fenesta.com",
+      },
+      {
+        protocol: "https",
+        hostname: "vigneshindustries.in",
+      },
+      {
+        protocol: "https",
+        hostname: "images.pexels.com",
+      },
+      {
+        protocol: "https",
+        hostname: "thumb.wikimedia.org",
+      },
+    ],
+  },
 };
 
 export default nextConfig;
